@@ -52,4 +52,4 @@ Here's a list of functions and the parameters they require in the given order:
 - hovercmd  (a combination of hover and command): command (must be preceded by a / to work), hover text, base text
 
 
-Note: If you wish to see the code for this formatting it is located in the TextUtils class within the util package. The code was written by Cassy343. https://github.com/Cassy343
+Note: If you wish to see the code for this formatting it is located in the TextUtils class within the util package. The code was written by `Cassy343`. https://github.com/Cassy343
