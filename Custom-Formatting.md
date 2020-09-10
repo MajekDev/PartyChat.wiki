@@ -21,10 +21,14 @@ Any combination of formats and colors can be used, the only combinations not all
 **Expressions and scope:**
 
 An expression is any text which may or may not contain format statements or function statements (as detailed below). The parser for the formatting system parses expressions individually, and are the second-smallest unit within the format (with statements being the smallest unit). A given expression has a scope, which is basically an imaginary space that contains the set of colors and formats currently being used in the expression.  The colors and formats in an expression's scope can change if format statements are used to modify them mid-way through the text.
-Why is this useful? Well, expressions can contain expressions within themselves, and the outer expression's scope is inherited into the inner expression, while the inner expression's scope does not leak out into the outer expression. An inner expression is placed inside {}'s. (Side note, if you wish to escape one of the special characters in this format system, use a \. For example, \{\} will not create an inner expression, rather it will show up in the output as {}). Let's look at a basic example, &(gold)This is {&(green)a test} message. yields the following output:
+Why is this useful? Well, expressions can contain expressions within themselves, and the outer expression's scope is inherited into the inner expression, while the inner expression's scope does not leak out into the outer expression. An inner expression is placed inside {}'s. (Side note, if you wish to escape one of the special characters in this format system, use a \. 
+
+For example, \{\} will not create an inner expression, rather it will show up in the output as {}). Let's look at a basic example, &(gold)This is {&(green)a test} message. yields the following output:
 (https://imgur.com/a/5b1tvsw)
 
-As you can see, the color only changes to green within the text inside the curly brackets, and goes back to gold after the inner expression is terminated with a closing curly bracket. This design feature was meant to prevent the constant changing of the color of a single line of text. As mentioned earlier, it is important to note that the outer expression's scope (colors and formatting) is inherited into the inner expression. For example, &(gold,italic)This is {&(underline)a test} message. yields the following output:
+As you can see, the color only changes to green within the text inside the curly brackets, and goes back to gold after the inner expression is terminated with a closing curly bracket. This design feature was meant to prevent the constant changing of the color of a single line of text. As mentioned earlier, it is important to note that the outer expression's scope (colors and formatting) is inherited into the inner expression. 
+
+For example, &(gold,italic)This is {&(underline)a test} message. yields the following output:
 (https://imgur.com/a/MqhaUPn)
 
 Now for an example including everything covered so far: &(gold,italic)This {&(underline)is a &(green,!italic)test} message.
