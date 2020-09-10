@@ -23,7 +23,7 @@ As you can see, the color only changes to green within the text inside the curly
 (https://imgur.com/a/MqhaUPn)
 
 Now for an example including everything covered so far: &(gold,italic)This {&(underline)is a &(green,!italic)test} message.
-![](https://imgur.com/a/pqcW8c6)
+(https://imgur.com/a/pqcW8c6)
 
 
 **Functions:**
