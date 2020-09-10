@@ -37,7 +37,11 @@ Now for an example including everything covered so far: &(gold,italic)This {&(un
 
 **Functions:**
 
-Functions are used to add interactivity to text in the form of hover text that shows up when one's cursor is places over some text, or in the form of clickable text that opens links or runs commands. Functions take the form of $(<command>,<args>...), so essentially $ tells you it's a function, and the first word in the parentheses tells you which function it is, and the rest of the comma-separated parameters in the parentheses are arguments for the given function. One simple example is the link function, which is used to attach a link to some text. Its usage is as follows: $(link,<link>,<text>). For example, $(link,https://www.google.com,link to google) will produce text that says "link to google" and upon clicking will prompt the player to follow a link that takes them to https://www.google.com. Note: whenever a function accepts some form of text, what it's really looking for is an expression, so you can input full-on formatted text with color codes and more commands if you wish. That text is already treated as an inner expression. Another example is the hover function. For example, $(hover,&(green)Hover text,&(gold)Base text) will yield the following if the player's cursor is placed over the base text (which is always shown):
+Functions are used to add interactivity to text in the form of hover text that shows up when one's cursor is places over some text, or in the form of clickable text that opens links or runs commands. Functions take the form of $(<command>,<args>...), so essentially $ tells you it's a function, and the first word in the parentheses tells you which function it is, and the rest of the comma-separated parameters in the parentheses are arguments for the given function. One simple example is the link function, which is used to attach a link to some text. Its usage is as follows: $(link,<link>,<text>). 
+
+For example, $(link,https://www.google.com,link to google) will produce text that says "link to google" and upon clicking will prompt the player to follow a link that takes them to https://www.google.com. Note: whenever a function accepts some form of text, what it's really looking for is an expression, so you can input full-on formatted text with color codes and more commands if you wish. That text is already treated as an inner expression. Another example is the hover function. 
+
+For example, $(hover,&(green)Hover text,&(gold)Base text) will yield the following if the player's cursor is placed over the base text (which is always shown):
 (https://imgur.com/a/uOcKXBX)
 
 Here's a list of functions and the parameters they require in the given order:
@@ -46,3 +50,5 @@ Here's a list of functions and the parameters they require in the given order:
 - command (upon clicking the text, the given command is run): command (must be preceded by a / to work), text
 - hoverlink (a combination of hover and link): link, hover text, base text
 - hovercmd  (a combination of hover and command): command (must be preceded by a / to work), hover text, base text
+
+Note: If you wish to see the code for this formatting it is located in the TextUtils class within the util package. The code was written by Cassy343. https://github.com//Cassy343
