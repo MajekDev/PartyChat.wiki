@@ -1,8 +1,11 @@
 **Coloring and formatting:**
 
 As many of you are already familiar with, our chat supports color and format codes represented by an ampersand followed by a letter or number. For example, &6 is gold, &c is red, and &o is italic. This is somewhat tedious and unintuitive, as in someone cannot look at one of the color codes and know it's effect immediately. The custom system does away with this, rather having the full name of the color in parentheses followed by an ampersand such as &(gold), &(red), &(italic), etc. The formats (italicizing, bolding, underlining, etc.) can be added alongside the colors as well by separating them with a comma. Take for instance a bit of text that is italicized and gold, here is the standard color code system versus the custom system:
+
 Standard: &6&oItalic gold
+
 Custom: &(gold,italic)Italic gold
+
 Adding a second color statement (ampersand with colors/formats in parentheses) is placed in the text, then the new color is adopted however the formats (non-color changes) are additive. For example in &(red,italic)This is &(blue)a test &(bold)message., "This is" will be red, and "a test message" will be blue, however the whole message will be italicized with only "message" being bolded as shown in the image below.
 (https://imgur.com/a/vpif8Mu)
 
