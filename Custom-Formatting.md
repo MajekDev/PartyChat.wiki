@@ -4,7 +4,7 @@ As many of you are already familiar with, our chat supports color and format cod
 Standard: &6&oItalic gold
 Custom: &(gold,italic)Italic gold
 Adding a second color statement (ampersand with colors/formats in parentheses) is placed in the text, then the new color is adopted however the formats (non-color changes) are additive. For example in &(red,italic)This is &(blue)a test &(bold)message., "This is" will be red, and "a test message" will be blue, however the whole message will be italicized with only "message" being bolded as shown in the image below.
-![](https://imgur.com/a/vpif8Mu)
+(https://imgur.com/a/vpif8Mu)
 
 
 If you wish to remove a format from the message part-way through, you should prefix it with a !. We'll use the previous example again except un-italicizing the word "message:" &(red,italic)This is &(blue)a test &(!italic)message. This produces the output below:
