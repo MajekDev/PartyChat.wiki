@@ -15,6 +15,7 @@ General commands:
 Leader only commands:
 * /party promote [player] - Promote the specified player to party leader. The current leader will be demoted to a party member.
 * /party remove [player] - Remove the specified player from the party. They will be sent a message saying you removed them.
+* /party rename [name] - Give your party a new name as long as it's not taken.
 * /party disband - Disbands the entire party. All players are removed and the party is deleted.
 * /party toggle [private/public] - Toggles whether or not players are able to request to join the party. Parties are public by default (this can be changed in the config file) and if they are private players will not be able to request to join.
 
